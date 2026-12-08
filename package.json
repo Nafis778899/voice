@@ -1,0 +1,14 @@
+{
+  "name": "smartaiautomate-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Smart AI Toronto website with integrated AI Voice Agent and live Cal.com appointment booking",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
